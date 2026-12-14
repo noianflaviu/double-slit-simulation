@@ -11,3 +11,11 @@ class InvalidNumberError(MathFrameworkError, TypeError):
 
 class MathDivisionByZeroError(MathFrameworkError, ZeroDivisionError):
     """Raised when attempting to divide by zero in the math framework."""
+
+
+class InvalidMatrixError(MathFrameworkError, ValueError):
+    """Raised when a matrix has invalid dimensions, indices, or projection parameters."""
+
+
+class NumericalInstabilityError(MathFrameworkError, ValueError):
+    """Raised when PDE solver parameters violate the CFL numerical stability condition."""

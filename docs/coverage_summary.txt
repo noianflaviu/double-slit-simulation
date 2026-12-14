@@ -1,0 +1,28 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.13.13, pytest-9.2.0, pluggy-1.7.0
+rootdir: /Users/flaviu/Documents/MARPI_Projects/double-slit-simulation
+configfile: pytest.ini
+testpaths: tests
+plugins: cov-7.1.0
+collected 24 items
+
+tests/unit/test_complex_number.py .............                          [ 54%]
+tests/unit/test_matrix4x4.py ....                                        [ 70%]
+tests/unit/test_vector3d.py ....                                         [ 87%]
+tests/unit/test_wave_pde.py ...                                          [100%]
+
+================================ tests coverage ================================
+______________ coverage: platform darwin, python 3.13.13-final-0 _______________
+
+Name                                    Stmts   Miss  Cover   Missing
+---------------------------------------------------------------------
+src/maths_framework/__init__.py             0      0   100%
+src/maths_framework/complex_number.py      81      0   100%
+src/maths_framework/exceptions.py           5      0   100%
+src/maths_framework/matrix4x4.py           77      0   100%
+src/maths_framework/vector3d.py            67      0   100%
+src/maths_framework/wave_pde.py            79      0   100%
+---------------------------------------------------------------------
+TOTAL                                     309      0   100%
+Coverage HTML written to dir docs/coverage_report
+============================== 24 passed in 0.10s ==============================
