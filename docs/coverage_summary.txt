@@ -4,11 +4,15 @@ rootdir: /Users/flaviu/Documents/MARPI_Projects/double-slit-simulation
 configfile: pytest.ini
 testpaths: tests
 plugins: cov-7.1.0
-collected 24 items
+collected 43 items
 
-tests/unit/test_complex_number.py .............                          [ 54%]
-tests/unit/test_matrix4x4.py ....                                        [ 70%]
-tests/unit/test_vector3d.py ....                                         [ 87%]
+tests/integration/test_simulation_pipeline.py .                          [  2%]
+tests/unit/test_complex_number.py .............                          [ 32%]
+tests/unit/test_matrix4x4.py ....                                        [ 41%]
+tests/unit/test_scene_projector.py ..........                            [ 65%]
+tests/unit/test_simulator.py ....                                        [ 74%]
+tests/unit/test_validator.py ....                                        [ 83%]
+tests/unit/test_vector3d.py ....                                         [ 93%]
 tests/unit/test_wave_pde.py ...                                          [100%]
 
 ================================ tests coverage ================================
@@ -22,7 +26,12 @@ src/maths_framework/exceptions.py           5      0   100%
 src/maths_framework/matrix4x4.py           77      0   100%
 src/maths_framework/vector3d.py            67      0   100%
 src/maths_framework/wave_pde.py            79      0   100%
+src/services/__init__.py                    0      0   100%
+src/services/models.py                     23      0   100%
+src/services/scene_projector.py            67      0   100%
+src/services/simulator.py                 144      0   100%
+src/services/validator.py                  91      0   100%
 ---------------------------------------------------------------------
-TOTAL                                     309      0   100%
+TOTAL                                     634      0   100%
 Coverage HTML written to dir docs/coverage_report
-============================== 24 passed in 0.07s ==============================
+============================== 43 passed in 0.16s ==============================
